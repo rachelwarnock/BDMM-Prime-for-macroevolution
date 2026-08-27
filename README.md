@@ -1,9 +1,24 @@
 ---
 author: Rachel C. M. Warnock,Timothy G. Vaughan,Louis du Plessis
-level: Intermediate
 title: BDMM-Prime for Macroevolution
 subtitle: The fossilized birth-death process and extensions
-beastversion: 2.7.7
+beastversion_tutorial: 2.7.7
+workflow: Advanced analysis
+status: current
+keywords:
+- fossilized birth-death
+- birth-death
+- population structure
+- tip dating
+packages:
+- BDMM-Prime
+- MM
+- BEAST_CLASSIC
+domains:
+- macroevolution
+- palaeontology
+- phylogeography
+beastversion_package: '2.7'
 ---
 
 # Background
